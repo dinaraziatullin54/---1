@@ -1,0 +1,283 @@
+img{
+    width: 200px;
+}
+
+
+header
+{background-color: #D2D4C8;
+text-align: center;
+padding: 24px;
+border-bottom: 1px solid #ccc;
+}
+
+nav ul{list-style-type: none;
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 12px;
+}
+
+nav ul li{display: block;
+padding: 8px;
+margin-bottom: 12px;
+background-color: #f4f7f9;
+border-radius: 8px;
+}
+
+nav ul li a {text-decoration: none;
+color: #2E3532;} 
+
+.about{
+    height: 60px;
+}
+
+.photo{
+    width:500px;
+    height: 270px;
+    margin-right: 10px;
+
+}
+
+
+.article{
+    display: flex;
+    width: 80%;
+
+}
+
+.article p{
+    width: 300px;
+    font-size: 20px;
+}
+
+
+.photo2{
+    width:500px;
+    height: 280px;
+    margin-right: 10px;
+}
+
+
+
+.photo3{
+    width:500px;
+    height: 280px;
+    margin-right: 10px;
+}
+
+.put{
+    display: flex;
+    width: 80%;
+}
+
+.put p{
+    width: 300px;
+    font-size: 20px;
+} 
+
+table{
+    width: 100%;
+    background: green;
+    border-spacing: 0;
+}
+
+th{
+    background: #496791;
+    color: #fff;
+}
+
+.photo4{
+    width: 30px;
+}
+
+.Metalurg{
+    width: 60px;
+}
+
+.Bars{
+    width: 60px;
+}
+
+.Abangard{
+    width: 60px;
+}
+.Minck{
+    width: 60px;
+}
+.CEBERST{
+    width: 60px;
+}
+
+.abto{
+    width: 60px;
+}
+
+.torpe{
+    width: 60px;
+}
+
+.Mck{
+    width: 60px;
+}
+
+.Neftix{
+    width: 60px;
+}
+
+.ccka{
+    width: 60px;
+}
+
+.calabat{
+    width: 60px;
+}
+
+.cparta{
+    width: 60px;
+}
+
+.cubir{
+    width: 60px;
+}
+
+.cka{
+    width: 60px;
+}
+
+.dragon{
+    width: 60px;
+}
+
+.Amur{
+    width: 60px;
+}
+
+.Lada{
+    width: 60px;
+}
+
+.Baras{
+    width: 60px;
+}
+
+.coxi{
+    width: 60px;
+}
+
+.Admi{
+    width: 60px;
+}
+
+
+
+td , th {
+    padding: 5px 10px;
+    border: 1px solid #333;
+    text-align: center;
+    color: white;
+}
+
+td:hover{
+    background-color: blue;
+}
+
+.Trac{
+    width: 60px;
+}
+
+
+.photo5 {
+    width: 600px;
+    height: 300px;
+    margin-right: 10px;
+}
+
+.photo6{
+    width: 600px;
+    height: 300px;
+    margin-right: 10px;
+}
+
+.photo7{
+    width: 600px;
+    height: 300px;
+    margin-right: 10px;
+    
+}
+
+.photo8{
+    width: 600px;
+    height: 300px;
+    margin-right: 10px;
+    
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+#footer{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+
+
+.title-text h4{
+    color: orange;
+    font-size: 20px;
+}
+
+.title-text h1{
+    font-size: 40px;
+}
+
+
+.footer{
+    background: url(img.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+     
+}
+
+.footer-left,.footer-right{
+    flex-basis: 35%;
+    padding: 10px;
+    margin-bottom: 20px;
+
+}
+
+.footer-right{
+    text-align: right;
+}
+
+.footer h2{
+    margin: 10px 0;
+    color: #fff;
+
+}
+
+.footer p{
+    line-height: 35px;
+    color: #fff;
+}
+
+
+
+body{
+    background-image: url("фон.jpg");
+}
+
+.containers{
+    display: flex;
+}
